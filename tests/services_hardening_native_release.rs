@@ -20,7 +20,7 @@ const SYSTEMD_UNIT: &str = include_str!("../packaging/systemd/rhi@.service");
 const RELEASE_ACCEPTANCE: &str = include_str!("../scripts/release-acceptance.sh");
 const XTASK_MANIFEST: &str = include_str!("../tools/xtask/Cargo.toml");
 
-const LIB_REVISION: &str = "e55c1749902811732167a2ce5c099e22e964624f";
+const LIB_REVISION: &str = "55e519731aca3e6fcb573e75b20961c34256befc";
 const LIB_REPOSITORY: &str = "https://github.com/radrootslabs/lib";
 
 #[test]
@@ -288,7 +288,7 @@ fn every_radroots_dependency_is_exactly_source_locked() {
     assert!(source.contains(&format!("?rev={LIB_REVISION}#{LIB_REVISION}")));
 
     for required in [
-        "url = \"github:radrootslabs/lib/e55c1749902811732167a2ce5c099e22e964624f\";",
+        "url = \"github:radrootslabs/lib/55e519731aca3e6fcb573e75b20961c34256befc\";",
         "systems = lib.lib.supportedSystems;",
         "nixosModules.default",
     ] {
