@@ -52,19 +52,19 @@ workspace = true
 
 [dependencies]
 base64 = "0.22"
-radroots_event = { git = "https://github.com/radrootslabs/lib", rev = "55e519731aca3e6fcb573e75b20961c34256befc", version = "=0.1.0-alpha", features = ["serde"] }
-radroots_event_codec = { git = "https://github.com/radrootslabs/lib", rev = "55e519731aca3e6fcb573e75b20961c34256befc", version = "=0.1.0-alpha", features = ["json"] }
-radroots_nostr = { git = "https://github.com/radrootslabs/lib", rev = "55e519731aca3e6fcb573e75b20961c34256befc", version = "=0.1.0-alpha", features = ["events"] }
-radroots_protocol = { git = "https://github.com/radrootslabs/lib", rev = "55e519731aca3e6fcb573e75b20961c34256befc", version = "=0.1.0-alpha" }
-radroots_runtime_paths = { git = "https://github.com/radrootslabs/lib", rev = "55e519731aca3e6fcb573e75b20961c34256befc", version = "=0.1.0-alpha" }
-radroots_service_host = { git = "https://github.com/radrootslabs/lib", rev = "55e519731aca3e6fcb573e75b20961c34256befc", version = "=0.1.0-alpha" }
-radroots_service_sqlite = { git = "https://github.com/radrootslabs/lib", rev = "55e519731aca3e6fcb573e75b20961c34256befc", version = "=0.1.0-alpha" }
-radroots_storage = { git = "https://github.com/radrootslabs/lib", rev = "55e519731aca3e6fcb573e75b20961c34256befc", version = "=0.1.0-alpha", default-features = false }
-radroots_transport = { git = "https://github.com/radrootslabs/lib", rev = "55e519731aca3e6fcb573e75b20961c34256befc", version = "=0.1.0-alpha", default-features = false, features = ["std"] }
-radroots_transport_nostr = { git = "https://github.com/radrootslabs/lib", rev = "55e519731aca3e6fcb573e75b20961c34256befc", version = "=0.1.0-alpha" }
-radroots_transport_nostr_native = { git = "https://github.com/radrootslabs/lib", rev = "55e519731aca3e6fcb573e75b20961c34256befc", version = "=0.1.0-alpha" }
-radroots_secrets = { git = "https://github.com/radrootslabs/lib", rev = "55e519731aca3e6fcb573e75b20961c34256befc", version = "=0.1.0-alpha" }
-radroots_trade = { git = "https://github.com/radrootslabs/lib", rev = "55e519731aca3e6fcb573e75b20961c34256befc", version = "=0.1.0-alpha" }
+radroots_event = { git = "https://github.com/radrootslabs/lib", rev = "05195328a9c6418704f72d8a9e490db2a7deac2f", version = "=0.1.0-alpha", features = ["serde"] }
+radroots_event_codec = { git = "https://github.com/radrootslabs/lib", rev = "05195328a9c6418704f72d8a9e490db2a7deac2f", version = "=0.1.0-alpha", features = ["json"] }
+radroots_nostr = { git = "https://github.com/radrootslabs/lib", rev = "05195328a9c6418704f72d8a9e490db2a7deac2f", version = "=0.1.0-alpha", features = ["events"] }
+radroots_protocol = { git = "https://github.com/radrootslabs/lib", rev = "05195328a9c6418704f72d8a9e490db2a7deac2f", version = "=0.1.0-alpha" }
+radroots_runtime_paths = { git = "https://github.com/radrootslabs/lib", rev = "05195328a9c6418704f72d8a9e490db2a7deac2f", version = "=0.1.0-alpha" }
+radroots_service_host = { git = "https://github.com/radrootslabs/lib", rev = "05195328a9c6418704f72d8a9e490db2a7deac2f", version = "=0.1.0-alpha" }
+radroots_service_sqlite = { git = "https://github.com/radrootslabs/lib", rev = "05195328a9c6418704f72d8a9e490db2a7deac2f", version = "=0.1.0-alpha" }
+radroots_storage = { git = "https://github.com/radrootslabs/lib", rev = "05195328a9c6418704f72d8a9e490db2a7deac2f", version = "=0.1.0-alpha", default-features = false }
+radroots_transport = { git = "https://github.com/radrootslabs/lib", rev = "05195328a9c6418704f72d8a9e490db2a7deac2f", version = "=0.1.0-alpha", default-features = false, features = ["std"] }
+radroots_transport_nostr = { git = "https://github.com/radrootslabs/lib", rev = "05195328a9c6418704f72d8a9e490db2a7deac2f", version = "=0.1.0-alpha" }
+radroots_transport_nostr_native = { git = "https://github.com/radrootslabs/lib", rev = "05195328a9c6418704f72d8a9e490db2a7deac2f", version = "=0.1.0-alpha" }
+radroots_secrets = { git = "https://github.com/radrootslabs/lib", rev = "05195328a9c6418704f72d8a9e490db2a7deac2f", version = "=0.1.0-alpha" }
+radroots_trade = { git = "https://github.com/radrootslabs/lib", rev = "05195328a9c6418704f72d8a9e490db2a7deac2f", version = "=0.1.0-alpha" }
 
 chacha20poly1305 = { version = "0.10" }
 clap = { version = "4", features = ["derive"] }

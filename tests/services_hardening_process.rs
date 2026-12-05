@@ -720,7 +720,7 @@ fn process_qualification_contract_freezes_the_exact_wave_closure() {
         lower_hex(&Sha256::digest(FAILURE_QUALIFICATION_CONTRACT)),
         contract["component_qualification"]["sha256"]
     );
-    assert!(SOURCE_LOCK.contains("revision = \"55e519731aca3e6fcb573e75b20961c34256befc\""));
+    assert!(SOURCE_LOCK.contains("revision = \"05195328a9c6418704f72d8a9e490db2a7deac2f\""));
 }
 
 #[test]

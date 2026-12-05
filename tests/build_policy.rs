@@ -44,7 +44,7 @@ fn source_lock_metadata_is_exact_and_nix_is_bound() {
 fn shared_host_packages_are_exactly_source_locked() {
     for dependency in ["radroots_service_host", "radroots_service_sqlite"] {
         assert!(MANIFEST.contains(&format!(
-            "{dependency} = {{ git = \"https://github.com/radrootslabs/lib\", rev = \"55e519731aca3e6fcb573e75b20961c34256befc\", version = \"=0.1.0-alpha\" }}"
+            "{dependency} = {{ git = \"https://github.com/radrootslabs/lib\", rev = \"05195328a9c6418704f72d8a9e490db2a7deac2f\", version = \"=0.1.0-alpha\" }}"
         )));
     }
 }
@@ -52,7 +52,7 @@ fn shared_host_packages_are_exactly_source_locked() {
 #[test]
 fn shared_service_sqlite_is_the_only_catalog_authority() {
     assert!(MANIFEST.contains(
-        "radroots_service_sqlite = { git = \"https://github.com/radrootslabs/lib\", rev = \"55e519731aca3e6fcb573e75b20961c34256befc\", version = \"=0.1.0-alpha\" }"
+        "radroots_service_sqlite = { git = \"https://github.com/radrootslabs/lib\", rev = \"05195328a9c6418704f72d8a9e490db2a7deac2f\", version = \"=0.1.0-alpha\" }"
     ));
     for forbidden in ["rusqlite", "libsqlite3-sys"] {
         assert!(
@@ -65,20 +65,20 @@ fn shared_service_sqlite_is_the_only_catalog_authority() {
 #[test]
 fn shared_storage_generation_type_is_exactly_source_locked() {
     assert!(MANIFEST.contains(
-        "radroots_storage = { git = \"https://github.com/radrootslabs/lib\", rev = \"55e519731aca3e6fcb573e75b20961c34256befc\", version = \"=0.1.0-alpha\", default-features = false }"
+        "radroots_storage = { git = \"https://github.com/radrootslabs/lib\", rev = \"05195328a9c6418704f72d8a9e490db2a7deac2f\", version = \"=0.1.0-alpha\", default-features = false }"
     ));
 }
 
 #[test]
 fn shared_transport_spi_is_exactly_source_locked_without_serde() {
     assert!(MANIFEST.contains(
-        "radroots_transport = { git = \"https://github.com/radrootslabs/lib\", rev = \"55e519731aca3e6fcb573e75b20961c34256befc\", version = \"=0.1.0-alpha\", default-features = false, features = [\"std\"] }"
+        "radroots_transport = { git = \"https://github.com/radrootslabs/lib\", rev = \"05195328a9c6418704f72d8a9e490db2a7deac2f\", version = \"=0.1.0-alpha\", default-features = false, features = [\"std\"] }"
     ));
     assert!(MANIFEST.contains(
-        "radroots_transport_nostr = { git = \"https://github.com/radrootslabs/lib\", rev = \"55e519731aca3e6fcb573e75b20961c34256befc\", version = \"=0.1.0-alpha\" }"
+        "radroots_transport_nostr = { git = \"https://github.com/radrootslabs/lib\", rev = \"05195328a9c6418704f72d8a9e490db2a7deac2f\", version = \"=0.1.0-alpha\" }"
     ));
     assert!(MANIFEST.contains(
-        "radroots_transport_nostr_native = { git = \"https://github.com/radrootslabs/lib\", rev = \"55e519731aca3e6fcb573e75b20961c34256befc\", version = \"=0.1.0-alpha\" }"
+        "radroots_transport_nostr_native = { git = \"https://github.com/radrootslabs/lib\", rev = \"05195328a9c6418704f72d8a9e490db2a7deac2f\", version = \"=0.1.0-alpha\" }"
     ));
 }
 
@@ -91,15 +91,15 @@ fn source_lock_binds_the_current_cargo_lock() {
     ));
     assert!(SOURCE_LOCK.contains(&format!("cargo_lock_sha256 = \"{digest}\"")));
     assert!(SOURCE_LOCK.contains(&format!("sha256 = \"{flake_digest}\"")));
-    assert!(SOURCE_LOCK.contains("revision = \"55e519731aca3e6fcb573e75b20961c34256befc\""));
+    assert!(SOURCE_LOCK.contains("revision = \"05195328a9c6418704f72d8a9e490db2a7deac2f\""));
     assert!(SOURCE_LOCK.contains(
         "workspace_catalog_sha256 = \"424909855b2af1ffc8fa6bbfd5aa0e6d17642662c18212fef4660e71700fbfc8\""
     ));
     assert!(SOURCE_LOCK.contains(
-        "source_archive_sha256 = \"ecbfd7b2a02f5c4d7ca97ebaf7611a8b4ec24faf8ba84745248d5db8d3c253bc\""
+        "source_archive_sha256 = \"1d23a5a2422ec5eba7737741201523f5e7ebf51438cc5bd5dfe4355f3dc97017\""
     ));
     assert!(SOURCE_LOCK.contains(
-        "[nix]\nmaterial = \"bound\"\nlib_revision = \"55e519731aca3e6fcb573e75b20961c34256befc\"\nsupported_systems = [\"aarch64-darwin\", \"x86_64-linux\"]\n"
+        "[nix]\nmaterial = \"bound\"\nlib_revision = \"05195328a9c6418704f72d8a9e490db2a7deac2f\"\nsupported_systems = [\"aarch64-darwin\", \"x86_64-linux\"]\n"
     ));
     assert!(SOURCE_LOCK.ends_with(
         "[contract_versions]\nconfig = 1\nstate = 11\nadmin = 1\nstatus = 1\nprovider = 1\n"

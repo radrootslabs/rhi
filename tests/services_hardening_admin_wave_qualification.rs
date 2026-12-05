@@ -121,7 +121,7 @@ fn qualification_is_executable_source_locked_and_authority_safe() {
             .all(|byte| byte.is_ascii_hexdigit() && !byte.is_ascii_uppercase())
     );
     assert_eq!(revision, "053d0c750bf9cd683c6ea37cefe7e79617ba629f");
-    assert!(MANIFEST.contains("rev = \"55e519731aca3e6fcb573e75b20961c34256befc\""));
+    assert!(MANIFEST.contains("rev = \"05195328a9c6418704f72d8a9e490db2a7deac2f\""));
     assert!(
         MANIFEST
             .contains("radroots_service_host = { git = \"https://github.com/radrootslabs/lib\"")

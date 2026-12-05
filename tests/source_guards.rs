@@ -43,7 +43,7 @@ fn rhi_manifest_exact_pins_radroots_contract() {
         );
         assert_eq!(
             dependency.get("rev").and_then(toml::Value::as_str),
-            Some("55e519731aca3e6fcb573e75b20961c34256befc"),
+            Some("05195328a9c6418704f72d8a9e490db2a7deac2f"),
             "RHI must source-lock {name} to the exact promoted Lib revision"
         );
         assert_eq!(

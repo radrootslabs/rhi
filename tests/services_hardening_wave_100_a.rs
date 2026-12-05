@@ -52,7 +52,7 @@ fn wave_one_removed_files_remain_absent_with_current_source_binding() {
         "schema = \"radroots.service.source_lock.v4\"\ncontract_version = 4\nservice = \"rhi\"\n"
     ));
     assert!(SOURCE_LOCK.contains("material = \"bound\""));
-    assert!(SOURCE_LOCK.contains("lib_revision = \"55e519731aca3e6fcb573e75b20961c34256befc\""));
+    assert!(SOURCE_LOCK.contains("lib_revision = \"05195328a9c6418704f72d8a9e490db2a7deac2f\""));
 }
 
 #[test]
